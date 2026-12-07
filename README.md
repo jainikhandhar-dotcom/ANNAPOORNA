@@ -1,6 +1,6 @@
- ANNAPOORNA – Smart Food Rescue Network
+ <h1>ANNAPOORNA – Smart Food Rescue Network</h1>
 
- Saving Food, Sharing Hopes.
+ <h2>Saving Food, Sharing Hopes.<\h2>
 
 AnnaPoorna is a web-based Smart Food Rescue Network designed to reduce food wastage by connecting food donors, NGOs, receivers and distributors through a coordinated digital platform.
 
