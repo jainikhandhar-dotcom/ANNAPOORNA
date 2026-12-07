@@ -7,7 +7,7 @@ AnnaPoorna is a web-based Smart Food Rescue Network designed to reduce food wast
 It aims to bridge the gap between surplus food and people who need it by making food donation, allocation and distribution more organised, accessible and efficient.
 
 
-PROBLEM STATEMENT
+<h3>PROBLEM STATEMENT</h3>
 
 A significant amount of edible food is wasted every day by restaurants, hotels, wedding events and individuals, while many people still struggle to access sufficient food.
 
@@ -16,7 +16,7 @@ One of the major challenges is the lack of coordination between food donors, org
 AnnaPoorna aims to solve this problem by bringing all the key participants together on one digital platform.
 
 
-OUR SOLUTION
+<h3>OUR SOLUTION</h3>
 
 AnnaPoorna provides a structured platform where:
 
@@ -31,9 +31,9 @@ Administrators can oversee users, donations, deliveries and platform activities.
 Our goal is to make the food rescue process more connected, transparent and accessible.
 
 
-FOUR USER ROLES
+<h3>FOUR USER ROLES</h3>
 
-1. Sender – Food Donor 
+<h4>1. Sender – Food Donor</h4>
 
 Restaurants, hotels, caterers, event organisers and individuals can:
 
@@ -47,7 +47,7 @@ Specify pickup location and deadline.
 
 Provide relevant FSSAI details for food businesses.
 
-2. Receiver – Food Recipient 
+<h4>2. Receiver – Food Recipient</h4> 
 
 NGOs, orphanages, shelters, old-age homes and other eligible organisations can:
 
@@ -59,7 +59,7 @@ Find suitable donations through smart matching.
 
 Accept full or partial quantities according to their requirements.
 
-3. Distributor – Delivery Partner 
+<h4>3. Distributor – Delivery Partner</h4>
 
 Verified delivery partners and volunteers can:
 
@@ -73,7 +73,7 @@ Update delivery progress.
 
 Support timely food distribution.
 
-4. Admin – Platform Management 
+<h4>4. Admin – Platform Management</h4> 
 
 The AnnaPoorna administration team is responsible for:
 
@@ -88,7 +88,7 @@ Handling complaints and reported incidents.
 Monitoring platform activities and maintaining accountability.
 
 
-KEY FEATURES
+<h3>KEY FEATURES</h3>
 
 Multilingual Interface: Language options to make the platform more accessible.
 
@@ -108,7 +108,7 @@ FSSAI Details: Supports the identification of food-business senders.
 
 Admin Monitoring: Provides administrative oversight of platform act
 
-CONTRIBUTIONS
+<h3>CONTRIBUTIONS</h3>
 
 We welcome suggestions and ideas that can help improve AnnaPoorna and make food rescue more accessible and efficient.
 
