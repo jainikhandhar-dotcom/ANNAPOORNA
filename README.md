@@ -9,6 +9,7 @@ It aims to bridge the gap between surplus food and people who need it by making 
 
 <h3>PROBLEM STATEMENT</h3>
 
+
 A significant amount of edible food is wasted every day by restaurants, hotels, wedding events and individuals, while many people still struggle to access sufficient food.
 
 One of the major challenges is the lack of coordination between food donors, organisations that need food and people responsible for transportation.
@@ -16,7 +17,9 @@ One of the major challenges is the lack of coordination between food donors, org
 AnnaPoorna aims to solve this problem by bringing all the key participants together on one digital platform.
 
 
+
 <h3>OUR SOLUTION</h3>
+
 
 AnnaPoorna provides a structured platform where:
 
@@ -31,7 +34,9 @@ Administrators can oversee users, donations, deliveries and platform activities.
 Our goal is to make the food rescue process more connected, transparent and accessible.
 
 
+
 <h3>FOUR USER ROLES</h3>
+
 
 <h4>1. Sender – Food Donor</h4>
 
@@ -88,7 +93,9 @@ Handling complaints and reported incidents.
 Monitoring platform activities and maintaining accountability.
 
 
+
 <h3>KEY FEATURES</h3>
+
 
 Multilingual Interface: Language options to make the platform more accessible.
 
@@ -108,7 +115,9 @@ FSSAI Details: Supports the identification of food-business senders.
 
 Admin Monitoring: Provides administrative oversight of platform act
 
+
 <h3>CONTRIBUTIONS</h3>
+
 
 We welcome suggestions and ideas that can help improve AnnaPoorna and make food rescue more accessible and efficient.
 
